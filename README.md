@@ -20,9 +20,9 @@ Senior SAP Integration Developer at **Accenture**, Chennai, with 5.4 years of SA
 
 ## Certifications
 - SAP Certified - Joule Studio Developer — SAP, Issued Dec 2026 · Expires Dec 2027 ([verified Credly badge](https://www.credly.com/badges/62cff8a0-9307-44e3-9c32-3bd1bcfc82f8))
-- SAP Certified - Positioning SAP Business AI Solutions as Part of SAP Business Suite — SAP, Issued Jun 2026 · Expires Jun 2027
-- SAP Certified - SAP Generative AI Developer — SAP, Issued May 2026 · Expires May 2027
-- SAP Certified - Integration Developer — SAP, Issued Jul 2025 · Expires Apr 2027
+- SAP Certified - Positioning SAP Business AI Solutions as Part of SAP Business Suite — SAP, Issued Jun 2026 · Expires Jun 2027 ([verified Credly badge](https://www.credly.com/badges/732ceffa-9d47-4429-a2c3-726d9065dc4c))
+- SAP Certified - SAP Generative AI Developer — SAP, Issued May 2026 · Expires May 2027 ([verified Credly badge](https://www.credly.com/badges/38e7f881-8547-4465-931f-8ee7ff3d41c5))
+- SAP Certified - Integration Developer — SAP, Issued Jul 2025 · Expires Apr 2027 ([verified Credly badge](https://www.credly.com/badges/ef35138c-92cd-4a39-83d4-3c46940a5348))
 
 ## Education
 - M.Sc Information Technology — University of Madras (2022–2023)
