@@ -19,12 +19,14 @@ Senior SAP Integration Developer at **Accenture**, Chennai, with 5.4 years of SA
   Led SAP PI/PO/CPI projects, adapter configuration and content-based routing.
 
 ## Certifications
-- C_JSD – SAP Certified Associate – Joule Studio Developer
-- SAP Cloud Integration for Developers
-- SAP Process Integration
-- Infosys Global Agile Developer Certification
-- Programming using Java
-- Software Design and Development (Design Patterns & SOLID Principles)
+- C_JSD – SAP Certified Associate – Joule Studio Developer — SAP ([verified Credly badge](https://www.credly.com/badges/62cff8a0-9307-44e3-9c32-3bd1bcfc82f8))
+- SAP Cloud Integration for Developers — Infosys, Apr 2022 · Credential ID Q5KGSDEEQ3
+- SAP Process Integration — Infosys, Feb 2022 · Credential ID POSIGSVYH1
+- Software Design and Development: Design Patterns & SOLID Principles — Skillsoft, Sep 2024 · Credential ID 114258697
+- Test Automation: Automated Software Testing — Skillsoft, Sep 2024 · Credential ID 114260976
+- Infosys Global Agile Developer Certification — Infosys, Aug 2022 · Credential ID 8ZWWS92KBT
+- Programming using Java — Infosys, Nov 2021 · Credential ID DGRJTY921G
+- Java 11 Essentials — Infosys, Oct 2021 · Credential ID 4J4NMXZO3J
 
 ## Education
 - M.Sc Information Technology — University of Madras (2022–2023)

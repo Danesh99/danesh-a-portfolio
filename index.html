@@ -713,12 +713,13 @@ function downloadResume() {
               <h3 class="text-2xl font-semibold text-blue-400 mb-4" id="el-l7fkks34">Certifications</h3>
               <ul class="space-y-2 text-gray-300" id="el-ss8382g9">
                 <li>• C_JSD – SAP Certified Associate – Joule Studio Developer</li>
-                <li id="el-qi7sl2bz">• SAP Cloud Integration for Developers</li>
-                <li id="el-ugvfv1uu">• SAP Process Integration</li>
-                <li id="el-d4oks15p">• Code Quality, Testing &amp; Development</li>
-                <li id="el-3qhr47lq">• Software Design and Development</li>
+                <li>• SAP Cloud Integration for Developers</li>
+                <li>• SAP Process Integration</li>
+                <li>• Software Design and Development: Design Patterns & SOLID Principles</li>
+                <li>• Test Automation: Automated Software Testing</li>
                 <li>• Infosys Global Agile Developer Certification</li>
                 <li>• Programming using Java</li>
+                <li>• Java 11 Essentials</li>
               </ul>
             </div>
           </div>
@@ -1409,105 +1410,68 @@ document.addEventListener('DOMContentLoaded', () => {
 
         <!-- Certifications Grid -->
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          <!-- SAP Joule Studio Developer -->
-          <div class="certification-card group" data-aos="fade-up" data-aos-delay="25">
-            <div
-              class="bg-neutral-800 p-6 rounded-xl border border-blue-600/30 hover:border-blue-600 transform hover:-translate-y-2 transition-all duration-300">
-              <div
-                class="h-16 w-16 bg-blue-600/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                <svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                    d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z">
-                  </path>
-                </svg>
-              </div>
-              <h3 class="text-xl font-semibold text-blue-400 mb-4">C_JSD – SAP Certified Associate – Joule Studio Developer</h3>
-              <p class="text-gray-300 mb-4">SAP certification in building Joule Studio agents and AI-assisted
-                enterprise experiences. <a class="text-blue-400 hover:underline" href="https://www.credly.com/badges/62cff8a0-9307-44e3-9c32-3bd1bcfc82f8" target="_blank" rel="noopener">View Credly badge</a></p>
-            </div>
-          </div>
-
-          <!-- SAP Cloud Integration -->
           <div class="certification-card group" data-aos="fade-up" data-aos-delay="50">
-            <div
-              class="bg-neutral-800 p-6 rounded-xl border border-blue-600/30 hover:border-blue-600 transform hover:-translate-y-2 transition-all duration-300">
-              <div
-                class="h-16 w-16 bg-blue-600/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                <svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                    d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z">
-                  </path>
-                </svg>
-              </div>
-              <h3 class="text-xl font-semibold text-blue-400 mb-4">SAP Cloud Integration for Developers</h3>
-              <p class="text-gray-300 mb-4">Expertise in cloud-based integration solutions and development methodologies
-              </p>
+            <div class="bg-neutral-800 p-6 rounded-xl border border-blue-600/30 hover:border-blue-600 transform hover:-translate-y-2 transition-all duration-300 h-full">
+              <div class="h-16 w-16 bg-blue-600/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300"><svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg></div>
+              <h3 class="text-xl font-semibold text-blue-400 mb-2">C_JSD – SAP Certified Associate – Joule Studio Developer</h3>
+              <p class="text-sm text-blue-300 mb-3">SAP · Verified Credly badge</p>
+              <p class="text-gray-300 mb-4">Building Joule Studio agents and AI-assisted enterprise experiences. <a class="text-blue-400 hover:underline" href="https://www.credly.com/badges/62cff8a0-9307-44e3-9c32-3bd1bcfc82f8" target="_blank" rel="noopener">Verify badge</a></p>
             </div>
           </div>
-
-          <!-- SAP Process Integration -->
           <div class="certification-card group" data-aos="fade-up" data-aos-delay="100">
-            <div
-              class="bg-neutral-800 p-6 rounded-xl border border-blue-600/30 hover:border-blue-600 transform hover:-translate-y-2 transition-all duration-300">
-              <div
-                class="h-16 w-16 bg-blue-600/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 animate">
-                <svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                    d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z">
-                  </path>
-                </svg>
-              </div>
-              <h3 class="text-xl font-semibold text-blue-400 mb-4">SAP Process Integration</h3>
-              <p class="text-gray-300 mb-4">Advanced knowledge in SAP PI/PO implementation and architecture</p>
+            <div class="bg-neutral-800 p-6 rounded-xl border border-blue-600/30 hover:border-blue-600 transform hover:-translate-y-2 transition-all duration-300 h-full">
+              <div class="h-16 w-16 bg-blue-600/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300"><svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg></div>
+              <h3 class="text-xl font-semibold text-blue-400 mb-2">SAP Cloud Integration for Developers</h3>
+              <p class="text-sm text-blue-300 mb-3">Infosys · Issued Apr 2022 · Credential ID Q5KGSDEEQ3</p>
+              <p class="text-gray-300 mb-4">Cloud-based integration solutions and development methodologies on SAP BTP.</p>
             </div>
           </div>
-
-          <!-- Software Design -->
+          <div class="certification-card group" data-aos="fade-up" data-aos-delay="150">
+            <div class="bg-neutral-800 p-6 rounded-xl border border-blue-600/30 hover:border-blue-600 transform hover:-translate-y-2 transition-all duration-300 h-full">
+              <div class="h-16 w-16 bg-blue-600/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300"><svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg></div>
+              <h3 class="text-xl font-semibold text-blue-400 mb-2">SAP Process Integration</h3>
+              <p class="text-sm text-blue-300 mb-3">Infosys · Issued Feb 2022 · Credential ID POSIGSVYH1</p>
+              <p class="text-gray-300 mb-4">SAP PI/PO implementation, architecture and enterprise integration design.</p>
+            </div>
+          </div>
           <div class="certification-card group" data-aos="fade-up" data-aos-delay="200">
-            <div
-              class="bg-neutral-800 p-6 rounded-xl border border-blue-600/30 hover:border-blue-600 transform hover:-translate-y-2 transition-all duration-300">
-              <div
-                class="h-16 w-16 bg-blue-600/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                <svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                    d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
-                </svg>
-              </div>
-              <h3 class="text-xl font-semibold text-blue-400 mb-4">Software Design and Development</h3>
-              <p class="text-gray-300 mb-4">Design Patterns & SOLID Principles implementation</p>
+            <div class="bg-neutral-800 p-6 rounded-xl border border-blue-600/30 hover:border-blue-600 transform hover:-translate-y-2 transition-all duration-300 h-full">
+              <div class="h-16 w-16 bg-blue-600/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300"><svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg></div>
+              <h3 class="text-xl font-semibold text-blue-400 mb-2">Software Design and Development: Design Patterns & SOLID Principles</h3>
+              <p class="text-sm text-blue-300 mb-3">Skillsoft · Issued Sep 2024 · Credential ID 114258697</p>
+              <p class="text-gray-300 mb-4">Design patterns and SOLID principles for maintainable software design.</p>
             </div>
           </div>
-
-          <!-- Code Quality -->
+          <div class="certification-card group" data-aos="fade-up" data-aos-delay="250">
+            <div class="bg-neutral-800 p-6 rounded-xl border border-blue-600/30 hover:border-blue-600 transform hover:-translate-y-2 transition-all duration-300 h-full">
+              <div class="h-16 w-16 bg-blue-600/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300"><svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg></div>
+              <h3 class="text-xl font-semibold text-blue-400 mb-2">Test Automation: Automated Software Testing</h3>
+              <p class="text-sm text-blue-300 mb-3">Skillsoft · Issued Sep 2024 · Credential ID 114260976</p>
+              <p class="text-gray-300 mb-4">Automated software testing practices and quality assurance.</p>
+            </div>
+          </div>
           <div class="certification-card group" data-aos="fade-up" data-aos-delay="300">
-            <div
-              class="bg-neutral-800 p-6 rounded-xl border border-blue-600/30 hover:border-blue-600 transform hover:-translate-y-2 transition-all duration-300">
-              <div
-                class="h-16 w-16 bg-blue-600/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                <svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
-                  </path>
-                </svg>
-              </div>
-              <h3 class="text-xl font-semibold text-blue-400 mb-4">Code Quality & Testing</h3>
-              <p class="text-gray-300 mb-4">Best practices in development, testing, and quality assurance</p>
+            <div class="bg-neutral-800 p-6 rounded-xl border border-blue-600/30 hover:border-blue-600 transform hover:-translate-y-2 transition-all duration-300 h-full">
+              <div class="h-16 w-16 bg-blue-600/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300"><svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg></div>
+              <h3 class="text-xl font-semibold text-blue-400 mb-2">Infosys Global Agile Developer Certification</h3>
+              <p class="text-sm text-blue-300 mb-3">Infosys · Issued Aug 2022 · Credential ID 8ZWWS92KBT</p>
+              <p class="text-gray-300 mb-4">Agile development practices for enterprise delivery teams.</p>
             </div>
           </div>
-
-          <!-- Hybrid Cloud -->
+          <div class="certification-card group" data-aos="fade-up" data-aos-delay="350">
+            <div class="bg-neutral-800 p-6 rounded-xl border border-blue-600/30 hover:border-blue-600 transform hover:-translate-y-2 transition-all duration-300 h-full">
+              <div class="h-16 w-16 bg-blue-600/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300"><svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg></div>
+              <h3 class="text-xl font-semibold text-blue-400 mb-2">Programming using Java</h3>
+              <p class="text-sm text-blue-300 mb-3">Infosys · Issued Nov 2021 · Credential ID DGRJTY921G</p>
+              <p class="text-gray-300 mb-4">Core Java programming for enterprise application development.</p>
+            </div>
+          </div>
           <div class="certification-card group" data-aos="fade-up" data-aos-delay="400">
-            <div
-              class="bg-neutral-800 p-6 rounded-xl border border-blue-600/30 hover:border-blue-600 transform hover:-translate-y-2 transition-all duration-300">
-              <div
-                class="h-16 w-16 bg-blue-600/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                <svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                    d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path>
-                </svg>
-              </div>
-              <h3 class="text-xl font-semibold text-blue-400 mb-4">Hybrid Environment Pipelines</h3>
-              <p class="text-gray-300 mb-4">Hybrid Cloud Transformation and integration expertise</p>
+            <div class="bg-neutral-800 p-6 rounded-xl border border-blue-600/30 hover:border-blue-600 transform hover:-translate-y-2 transition-all duration-300 h-full">
+              <div class="h-16 w-16 bg-blue-600/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300"><svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg></div>
+              <h3 class="text-xl font-semibold text-blue-400 mb-2">Java 11 Essentials</h3>
+              <p class="text-sm text-blue-300 mb-3">Infosys · Issued Oct 2021 · Credential ID 4J4NMXZO3J</p>
+              <p class="text-gray-300 mb-4">Java 11 language essentials and object-oriented development.</p>
             </div>
           </div>
         </div>
