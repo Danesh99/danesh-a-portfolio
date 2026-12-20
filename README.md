@@ -13,7 +13,7 @@ Senior SAP Integration Developer at **Accenture**, Chennai, with 5.4 years of SA
 - Java · HTML · CSS · Agile
 
 ## Experience
-- **Accenture** — Packaged App Development Senior Analyst (Aug 2024 – Present)
+- **Accenture** — Packaged App Development Specialist (Aug 2024 – Present)
   SAP CPI end-to-end integration, Azure API Management, SAP Event Mesh, SAP AEM and API-led integration.
 - **Infosys** — System Engineer (Jul 2021 – Aug 2024)
   Led SAP PI/PO/CPI projects, adapter configuration and content-based routing.
