@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Danesh Arunothayam — Senior SAP Integration Developer at Accenture, Chennai. SAP CI, SAP CPI, SAP PI/PO, SAP AEM, API Management and Azure APIM.">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#05070d">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="robots" content="index, follow">
 
@@ -401,6 +401,47 @@
 
 
 
+
+<!-- Advanced UI layer -->
+<style id="advanced-ui">
+:root{--glow:#38bdf8;--glow2:#818cf8;--glow3:#e879f9}
+html{scroll-behavior:smooth}
+body{background:#05070d!important;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:
+ radial-gradient(700px 420px at 12% -5%,rgba(56,189,248,.22),transparent 60%),
+ radial-gradient(760px 460px at 88% 8%,rgba(129,140,248,.20),transparent 60%),
+ radial-gradient(680px 520px at 50% 105%,rgba(232,121,249,.13),transparent 60%),#05070d;
+ animation:aurora 16s ease-in-out infinite alternate}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.35;
+ background-image:linear-gradient(rgba(148,163,184,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.055) 1px,transparent 1px);
+ background-size:54px 54px;mask-image:radial-gradient(ellipse 90% 70% at 50% 0%,#000 30%,transparent 75%)}
+@keyframes aurora{0%{filter:hue-rotate(0deg) saturate(1)}100%{filter:hue-rotate(28deg) saturate(1.25)}}
+#scroll-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:9999;background:linear-gradient(90deg,var(--glow),var(--glow2),var(--glow3));box-shadow:0 0 14px rgba(56,189,248,.8)}
+#cursor-glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:0;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(56,189,248,.10),transparent 65%);transition:opacity .3s}
+header,nav{backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4)}
+h1{background:linear-gradient(100deg,#fff 20%,#7dd3fc 45%,#a5b4fc 65%,#f0abfc 90%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent!important;animation:shine 7s linear infinite}
+@keyframes shine{to{background-position:220% center}}
+h2{letter-spacing:-.02em}
+section{position:relative}
+.reveal{opacity:0;transform:translateY(34px) scale(.985);transition:opacity .85s cubic-bezier(.22,1,.36,1),transform .85s cubic-bezier(.22,1,.36,1)}
+.reveal.in{opacity:1;transform:none}
+.certification-card>div,.glass-card{background:linear-gradient(160deg,rgba(30,41,59,.72),rgba(15,23,42,.55))!important;backdrop-filter:blur(14px);border:1px solid rgba(125,211,252,.22)!important;box-shadow:0 18px 45px -18px rgba(0,0,0,.75),inset 0 1px 0 rgba(255,255,255,.06);position:relative;overflow:hidden;transform-style:preserve-3d;will-change:transform}
+.certification-card>div::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(56,189,248,.18),transparent 55%);opacity:0;transition:opacity .35s;pointer-events:none}
+.certification-card>div:hover::before{opacity:1}
+.certification-card>div:hover{border-color:rgba(125,211,252,.55)!important;box-shadow:0 26px 60px -18px rgba(56,189,248,.35),inset 0 1px 0 rgba(255,255,255,.08)}
+a[href*="credly.com"]{display:inline-flex;align-items:center;gap:.35rem;margin-top:.35rem;padding:.32rem .8rem;border-radius:999px;border:1px solid rgba(56,189,248,.45);background:rgba(56,189,248,.10);font-weight:600;transition:all .3s}
+a[href*="credly.com"]:hover{background:rgba(56,189,248,.25);transform:translateY(-2px);box-shadow:0 8px 22px -8px rgba(56,189,248,.7);text-decoration:none!important}
+button,a[class*="bg-blue"],a[class*="rounded"]{transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s}
+button:hover{transform:translateY(-2px)}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#0a0f1c}::-webkit-scrollbar-thumb{background:linear-gradient(#38bdf8,#818cf8);border-radius:8px}
+::selection{background:rgba(56,189,248,.4)}
+#back-top{position:fixed;right:20px;bottom:20px;z-index:9998;width:46px;height:46px;border-radius:50%;border:1px solid rgba(125,211,252,.5);background:rgba(15,23,42,.8);color:#7dd3fc;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:all .35s;backdrop-filter:blur(10px)}
+#back-top.show{opacity:1;pointer-events:auto}
+#back-top:hover{transform:translateY(-4px);box-shadow:0 12px 28px -10px rgba(56,189,248,.8)}
+.float-badge{animation:floaty 5s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+</style>
 </head>
 
 <body class="antialiased text-gray-800 min-h-screen flex flex-col">
@@ -422,6 +463,25 @@
 
   <!-- {bodyScripts} -->
 
+
+<div id="scroll-progress"></div><div id="cursor-glow"></div><button id="back-top" aria-label="Back to top">↑</button>
+<script id="advanced-ui-js">
+(function(){
+ var bar=document.getElementById('scroll-progress'),top=document.getElementById('back-top'),glow=document.getElementById('cursor-glow');
+ addEventListener('scroll',function(){var h=document.documentElement;var p=h.scrollTop/(h.scrollHeight-h.clientHeight)*100;bar.style.width=p+'%';top.classList.toggle('show',h.scrollTop>600)},{passive:true});
+ top.onclick=function(){scrollTo({top:0,behavior:'smooth'})};
+ if(matchMedia('(pointer:fine)').matches){addEventListener('mousemove',function(e){glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'},{passive:true});}
+ var els=document.querySelectorAll('section, .certification-card, h2');
+ els.forEach(function(el,i){el.classList.add('reveal');el.style.transitionDelay=(i%4)*70+'ms'});
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+ els.forEach(function(el){io.observe(el)});
+ document.querySelectorAll('.certification-card>div').forEach(function(card){
+  card.addEventListener('mousemove',function(e){var r=card.getBoundingClientRect();var x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;card.style.setProperty('--mx',(x*100)+'%');card.style.setProperty('--my',(y*100)+'%');card.style.transform='perspective(900px) rotateX('+((0.5-y)*7)+'deg) rotateY('+((x-0.5)*7)+'deg) translateY(-6px)'});
+  card.addEventListener('mouseleave',function(){card.style.transform=''});
+ });
+ document.querySelectorAll('.certification-card .rounded-full').forEach(function(b){b.classList.add('float-badge')});
+})();
+</script>
 </body>
 
 </html>
